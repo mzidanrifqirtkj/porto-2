@@ -34,3 +34,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# raw source assets (copies live under public/cv and public/images)
+/CV Zidan.pdf
+/CV Zidan Rifqi.pdf
+/IMG_9635.JPG

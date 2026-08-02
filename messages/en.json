@@ -1,0 +1,154 @@
+{
+  "Meta": {
+    "title": "Muhamamad Zidan Rifqi Ramadhan — Full-Stack Developer",
+    "description": "Portfolio of Muhamamad Zidan Rifqi Ramadhan, a back-end-focused Full-Stack Developer building reliable systems with Laravel, Node.js, and Golang."
+  },
+  "Nav": {
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects"
+  },
+  "Social": {
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  },
+  "LanguageSwitcher": {
+    "en": "EN",
+    "id": "ID"
+  },
+  "Hero": {
+    "greeting": "Hi, I'm {name}.",
+    "name": "Zidan",
+    "statusPill": "available for work",
+    "role": "Full-Stack Developer, back-end focused.",
+    "description": "I build reliable systems with Laravel, Node.js, and Golang.",
+    "currentlyWorkingOnPrefix": "Currently building",
+    "currentProject": "Hospital Information Systems",
+    "currentProjectSuffix": "@ PT Medika Digital Nusantara",
+    "topSkillsLabel": "top skills",
+    "topSkills": ["php", "laravel", "node.js", "golang", "docker"],
+    "sayHello": "Say Hello",
+    "downloadCv": "Download CV"
+  },
+  "About": {
+    "eyebrow": "// about",
+    "heading": "About",
+    "paragraph": "Back-end-focused Full-Stack Developer with a strong track record of architecting clean, scalable solutions to complex technical challenges. I use technologies such as PHP and JavaScript — including Laravel and Node.js — and am currently delving into Golang (Fiber). Skilled across the entire software development lifecycle, from optimizing existing features to designing new ones, and genuinely passionate about exploring new technology. Based in Yogyakarta, Indonesia, currently building Hospital Information Systems as a Full-Stack Developer at PT Medika Digital Nusantara. Bachelor of Informatic System, Universitas AKPRIND Yogyakarta (2021–2025), GPA 3.47."
+  },
+  "Skills": {
+    "eyebrow": "// skills",
+    "heading": "Skills",
+    "categories": [
+      {
+        "name": "Frontend",
+        "items": ["HTML", "CSS", "JavaScript", "React", "Vue", "Tailwind CSS"]
+      },
+      {
+        "name": "Backend",
+        "items": ["PHP", "Laravel", "Node.js", "Express.js", "Golang"]
+      },
+      {
+        "name": "Database",
+        "items": ["MySQL", "PostgreSQL", "MongoDB", "MS Access", "Oracle", "SQLite"]
+      },
+      {
+        "name": "Tools & Infra",
+        "items": ["Git", "GitHub", "GitLab", "Docker", "Redis", "AWS", "Tencent Cloud", "Cloudflare", "CI/CD"]
+      },
+      {
+        "name": "AI Tools",
+        "items": ["LLM", "OpenCode", "Claude Code", "9Router", "Hermes"]
+      }
+    ]
+  },
+  "Experience": {
+    "eyebrow": "~/experience",
+    "heading": "Experience",
+    "roles": [
+      {
+        "company": "PT Medika Digital Nusantara",
+        "role": "Full-Stack Developer",
+        "location": "Yogyakarta, Indonesia",
+        "dateRange": "Jan 2026 — Present",
+        "bullets": [
+          "Develop and maintain comprehensive Hospital Information Systems for multiple healthcare institutions using PHP, CSS, JavaScript, and OracleDB.",
+          "Architect and implement clinic web applications focused on ease of use and maintenance using Laravel and MySQL.",
+          "Create web interfaces based on the framework of the Analyzer System.",
+          "Optimize complex database schemas and queries to ensure accurate, real-time data usage.",
+          "Use Docker to ensure consistency across system environments.",
+          "Use pipelines and CI/CD to simplify deployment to the server.",
+          "Manage server environments with New Relic to monitor application health, diagnose issues through log analysis, and resolve production incidents with minimal downtime.",
+          "Implement data caching strategies using Redis, successfully reducing API response latency.",
+          "Integrate AI-assisted development tools like Claude Code into daily workflow, reducing boilerplate generation time by ~50% and accelerating feature delivery."
+        ],
+        "techStack": ["PHP", "HTML", "CSS", "JavaScript", "Laravel", "Tailwind CSS", "Oracle", "MySQL", "GitLab", "Redis"]
+      },
+      {
+        "company": "Freelance",
+        "role": "Full-Stack Developer",
+        "location": "Yogyakarta, Indonesia",
+        "dateRange": "Aug 2025 — Jan 2026",
+        "bullets": [
+          "Developed 10+ web and mobile applications for clients in the industrial sector using Laravel, Golang, Flutter, React.js, Bootstrap, and Tailwind CSS.",
+          "Built a responsive admin dashboard with React.js and Tailwind CSS, displaying real-time analytics via charts and tables.",
+          "Built systems using Laravel libraries such as Spatie, Breeze, Octane, and Inertia to simplify and accelerate development.",
+          "Built mobile apps for employee management — attendance, task distribution, overtime — with lazy loading and real-time data using Flutter and Golang.",
+          "Designed and implemented a RESTful API used by 10+ daily active users, handling transactions at 99.9% uptime using a Laravel + Golang microservices architecture.",
+          "Implemented Figma-based responsive layouts with Tailwind CSS, and used AWS S3 for file storage.",
+          "Collaborated with a team of 2–3 people using Git/GitHub, applying Agile and Kanban methodologies."
+        ],
+        "techStack": ["Laravel", "React.js", "Tailwind CSS", "Bootstrap", "Flutter", "Golang", "MySQL", "AWS S3"]
+      },
+      {
+        "company": "PT. Duta Wakaf Indonesia",
+        "role": "Full-Stack Developer Intern",
+        "location": "Yogyakarta, Indonesia",
+        "dateRange": "Oct 2024 — Jan 2025",
+        "bullets": [
+          "Led development of SWAKARTA, a Waqf-based CMS platform with 20 customizable templates on Laravel MVC, enabling non-technical users to launch a professional website in under 30 minutes.",
+          "Built a modular template system using Laravel MVC architecture to support dynamic content management.",
+          "Collaborated with a cross-functional team of 4–6 members using Git/GitHub for version control, applying Agile and Kanban (Trello) methodologies."
+        ],
+        "techStack": ["Laravel", "Breeze", "Bootstrap", "JavaScript", "MySQL"]
+      }
+    ]
+  },
+  "Projects": {
+    "eyebrow": "~/projects",
+    "heading": "Projects",
+    "items": [
+      {
+        "title": "SWAKARTA — Waqf-Based CMS Platform",
+        "description": "A Waqf-based CMS with 20 customizable templates on Laravel MVC, letting non-technical users launch a professional website in under 30 minutes.",
+        "techStack": ["Laravel", "MVC", "Bootstrap", "MySQL"],
+        "demoUrl": null,
+        "githubUrl": null
+      },
+      {
+        "title": "Hospital Information System",
+        "description": "Multi-institution hospital information systems with Docker-based deployment and Redis-cached data access for reliable, low-latency operation.",
+        "techStack": ["PHP", "Oracle", "Docker", "Redis"],
+        "demoUrl": null,
+        "githubUrl": null
+      },
+      {
+        "title": "Real-time Admin Dashboard",
+        "description": "A responsive admin dashboard with real-time analytics, charts, and tables built for industrial-sector clients.",
+        "techStack": ["React", "Tailwind CSS", "Laravel"],
+        "demoUrl": null,
+        "githubUrl": null
+      },
+      {
+        "title": "Employee Management Mobile App",
+        "description": "Mobile apps for attendance, task distribution, and overtime tracking with real-time sync, backed by a Laravel + Golang microservice API at 99.9% uptime.",
+        "techStack": ["Flutter", "Golang", "Laravel", "MySQL"],
+        "demoUrl": null,
+        "githubUrl": null
+      }
+    ]
+  },
+  "Footer": {
+    "copyright": "© {year} Muhamamad Zidan Rifqi Ramadhan. All rights reserved."
+  }
+}
