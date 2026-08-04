@@ -7,6 +7,7 @@ import {Space_Grotesk, IBM_Plex_Sans, JetBrains_Mono} from 'next/font/google';
 import {routing} from '@/i18n/routing';
 import {Header} from '@/components/header/Header';
 import {Footer} from '@/components/footer/Footer';
+import {ScrollToTop} from '@/components/ScrollToTop';
 import '../globals.css';
 
 const spaceGrotesk = Space_Grotesk({
@@ -67,6 +68,7 @@ export default async function LocaleLayout({children, params}: Props) {
           <Header />
           {children}
           <Footer />
+          <ScrollToTop />
         </NextIntlClientProvider>
       </body>
     </html>

@@ -1,6 +1,6 @@
 'use client';
 
-import {motion, type Variants} from 'framer-motion';
+import {motion, useReducedMotion, type Variants} from 'framer-motion';
 import {useTranslations} from 'next-intl';
 import type {ExperienceRole} from '@/lib/content-types';
 import {AnimatedSection} from '@/components/shared/AnimatedSection';
@@ -20,15 +20,16 @@ const item: Variants = {
 export function Experience() {
   const t = useTranslations('Experience');
   const roles = t.raw('roles') as ExperienceRole[];
+  const reduce = useReducedMotion();
 
   return (
-    <AnimatedSection id="experience" className="scroll-mt-24 px-6 py-16">
+    <AnimatedSection id="experience" className="scroll-mt-24 bg-surface/20 px-6 py-16">
       <div className="mx-auto max-w-2xl">
         <SectionEyebrow>{t('eyebrow')}</SectionEyebrow>
         <h2 className="mb-6 font-display text-2xl text-ink">{t('heading')}</h2>
         <motion.div
           variants={container}
-          initial="hidden"
+          initial={reduce ? false : 'hidden'}
           whileInView="show"
           viewport={{once: true, amount: 0.15}}
           className="flex flex-col gap-10"

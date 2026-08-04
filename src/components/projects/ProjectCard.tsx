@@ -5,7 +5,7 @@ import {GithubIcon} from '@/components/shared/icons/GithubIcon';
 
 export function ProjectCard({project}: {project: ProjectItem}) {
   return (
-    <div className="rounded-2xl border border-border bg-surface p-5">
+    <div className="rounded-2xl border border-border bg-surface p-5 transition-all duration-200 motion-safe:hover:-translate-y-0.5 motion-safe:hover:border-ink-muted/50 hover:shadow-[0_0_24px_rgba(242,242,240,0.04)]">
       <h3 className="mb-2 font-display text-base text-ink">{project.title}</h3>
       <p className="mb-4 font-body text-sm leading-relaxed text-ink-muted">
         {project.description}

@@ -1,6 +1,6 @@
 'use client';
 
-import {motion, type Variants} from 'framer-motion';
+import {motion, useReducedMotion, type Variants} from 'framer-motion';
 import {useTranslations} from 'next-intl';
 import type {ProjectItem} from '@/lib/content-types';
 import {AnimatedSection} from '@/components/shared/AnimatedSection';
@@ -20,6 +20,7 @@ const item: Variants = {
 export function Projects() {
   const t = useTranslations('Projects');
   const items = t.raw('items') as ProjectItem[];
+  const reduce = useReducedMotion();
 
   return (
     <AnimatedSection id="projects" className="scroll-mt-24 px-6 py-16">
@@ -28,7 +29,7 @@ export function Projects() {
         <h2 className="mb-6 font-display text-2xl text-ink">{t('heading')}</h2>
         <motion.div
           variants={container}
-          initial="hidden"
+          initial={reduce ? false : 'hidden'}
           whileInView="show"
           viewport={{once: true, amount: 0.15}}
           className="grid grid-cols-1 gap-4 md:grid-cols-2"

@@ -20,6 +20,7 @@
   "Hero": {
     "greeting": "Hi, I'm {name}.",
     "name": "Zidan",
+    "avatarAlt": "Zidan profile photo",
     "statusPill": "available for work",
     "role": "Full-Stack Developer, back-end focused.",
     "description": "I build reliable systems with Laravel, Node.js, and Golang.",

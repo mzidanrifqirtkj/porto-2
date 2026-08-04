@@ -6,7 +6,7 @@ export function About() {
   const t = useTranslations('About');
 
   return (
-    <AnimatedSection id="about" className="scroll-mt-24 px-6 py-16">
+    <AnimatedSection id="about" className="scroll-mt-24 bg-surface/20 px-6 py-16">
       <div className="mx-auto max-w-2xl">
         <SectionEyebrow>{t('eyebrow')}</SectionEyebrow>
         <h2 className="mb-4 font-display text-2xl text-ink">{t('heading')}</h2>

@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import {motion, type Variants} from 'framer-motion';
+import {motion, useReducedMotion, type Variants} from 'framer-motion';
 import {useLocale, useTranslations} from 'next-intl';
 import {resolveCvHref, type Locale} from '@/lib/cv';
 import {EMAIL} from '@/lib/social-links';
@@ -22,23 +22,24 @@ export function Hero() {
   const t = useTranslations('Hero');
   const locale = useLocale() as Locale;
   const topSkills = t.raw('topSkills') as string[];
+  const reduce = useReducedMotion();
 
   return (
     <section className="hero-glow relative px-6 pb-24 pt-40">
       <motion.div
         variants={container}
-        initial="hidden"
-        animate="show"
+        initial={reduce ? false : 'hidden'}
+        animate={reduce ? false : 'show'}
         className="mx-auto flex max-w-2xl flex-col items-start gap-5"
       >
         <motion.div variants={item} className="avatar-ring rounded-full p-[3px]">
           <div className="overflow-hidden rounded-full bg-canvas">
             <Image
-              src="/images/avatar-placeholder.svg"
-              alt=""
-              width={72}
-              height={72}
-              className="h-[72px] w-[72px] rounded-full"
+              src="/images/hero.webp"
+              alt={t('avatarAlt')}
+              width={120}
+              height={120}
+              className="h-[120px] w-[120px] rounded-full object-cover"
               priority
             />
           </div>

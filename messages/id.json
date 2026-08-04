@@ -20,6 +20,7 @@
   "Hero": {
     "greeting": "Hai, saya {name}.",
     "name": "Zidan",
+    "avatarAlt": "Foto profil Zidan",
     "statusPill": "terbuka untuk peluang",
     "role": "Full-Stack Developer, fokus back-end.",
     "description": "Saya membangun sistem yang andal dengan Laravel, Node.js, dan Golang.",
