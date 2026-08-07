@@ -3,11 +3,13 @@
 import {useEffect, useState} from 'react';
 import {AnimatePresence, motion, useReducedMotion} from 'framer-motion';
 import {Menu, X} from 'lucide-react';
+import {useTranslations} from 'next-intl';
 import {NavLinks} from './NavLinks';
 import {SocialIcons} from './SocialIcons';
 import {LanguageSwitcher} from './LanguageSwitcher';
 
 export function Header() {
+  const t = useTranslations('Nav');
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const reduce = useReducedMotion();
@@ -49,7 +51,7 @@ export function Header() {
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
             aria-controls="mobile-menu"
-            aria-label={open ? 'Close menu' : 'Open menu'}
+            aria-label={open ? t('closeMenu') : t('openMenu')}
             className="text-ink-muted transition-colors hover:text-ink md:hidden"
           >
             {open ? <X size={20} /> : <Menu size={20} />}

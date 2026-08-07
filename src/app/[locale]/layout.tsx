@@ -8,6 +8,7 @@ import {routing} from '@/i18n/routing';
 import {Header} from '@/components/header/Header';
 import {Footer} from '@/components/footer/Footer';
 import {ScrollToTop} from '@/components/ScrollToTop';
+import {SITE_URL} from '@/lib/site';
 import '../globals.css';
 
 const spaceGrotesk = Space_Grotesk({
@@ -39,9 +40,42 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const {locale} = await params;
   const t = await getTranslations({locale, namespace: 'Meta'});
+  const title = t('title');
+  const description = t('description');
+  const ogImage = {
+    url: '/images/hero.webp',
+    width: 240,
+    height: 240,
+    type: 'image/webp'
+  };
+
   return {
-    title: t('title'),
-    description: t('description')
+    metadataBase: new URL(SITE_URL),
+    title,
+    description,
+    alternates: {
+      canonical: `/${locale}`,
+      languages: Object.fromEntries(routing.locales.map((l) => [l, `/${l}`]))
+    },
+    openGraph: {
+      title,
+      description,
+      url: `/${locale}`,
+      siteName: title,
+      locale: locale === 'id' ? 'id_ID' : 'en_US',
+      type: 'website',
+      images: [ogImage]
+    },
+    twitter: {
+      card: 'summary',
+      title,
+      description,
+      images: ['/images/hero.webp']
+    },
+    robots: {
+      index: true,
+      follow: true
+    }
   };
 }
 

@@ -18,4 +18,5 @@ export interface ProjectItem {
   techStack: string[];
   demoUrl: string | null;
   githubUrl: string | null;
+  image?: string | null;
 }

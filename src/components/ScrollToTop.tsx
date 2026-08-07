@@ -3,8 +3,10 @@
 import {useEffect, useState} from 'react';
 import {AnimatePresence, motion, useReducedMotion} from 'framer-motion';
 import {ArrowUp} from 'lucide-react';
+import {useTranslations} from 'next-intl';
 
 export function ScrollToTop() {
+  const t = useTranslations('ScrollToTop');
   const [visible, setVisible] = useState(false);
   const reduce = useReducedMotion();
 
@@ -20,7 +22,7 @@ export function ScrollToTop() {
       {visible && (
         <motion.a
           href="#"
-          aria-label="Back to top"
+          aria-label={t('backToTop')}
           initial={reduce ? false : {opacity: 0, scale: 0.8}}
           animate={{opacity: 1, scale: 1}}
           exit={{opacity: 0, scale: 0.8}}

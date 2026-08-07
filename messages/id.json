@@ -7,7 +7,12 @@
     "about": "Tentang",
     "skills": "Skill",
     "experience": "Pengalaman",
-    "projects": "Proyek"
+    "projects": "Proyek",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu"
+  },
+  "ScrollToTop": {
+    "backToTop": "Kembali ke atas"
   },
   "Social": {
     "linkedin": "LinkedIn",
@@ -123,28 +128,32 @@
         "description": "CMS berbasis Wakaf dengan 20 template yang dapat disesuaikan di atas Laravel MVC, memungkinkan pengguna non-teknis meluncurkan situs profesional dalam waktu kurang dari 30 menit.",
         "techStack": ["Laravel", "MVC", "Bootstrap", "MySQL"],
         "demoUrl": null,
-        "githubUrl": null
+        "githubUrl": null,
+        "image": null
       },
       {
         "title": "Sistem Informasi Rumah Sakit",
         "description": "Sistem informasi rumah sakit multi-institusi dengan deployment berbasis Docker dan data ter-cache Redis untuk operasional yang andal dan berlatensi rendah.",
         "techStack": ["PHP", "Oracle", "Docker", "Redis"],
         "demoUrl": null,
-        "githubUrl": null
+        "githubUrl": null,
+        "image": null
       },
       {
         "title": "Dashboard Admin Real-time",
         "description": "Dashboard admin responsif dengan analitik real-time, grafik, dan tabel untuk klien di sektor industri.",
         "techStack": ["React", "Tailwind CSS", "Laravel"],
         "demoUrl": null,
-        "githubUrl": null
+        "githubUrl": null,
+        "image": null
       },
       {
         "title": "Aplikasi Mobile Manajemen Karyawan",
         "description": "Aplikasi mobile untuk presensi, distribusi tugas, dan pencatatan lembur dengan sinkronisasi real-time, didukung API microservice Laravel + Golang dengan uptime 99,9%.",
         "techStack": ["Flutter", "Golang", "Laravel", "MySQL"],
         "demoUrl": null,
-        "githubUrl": null
+        "githubUrl": null,
+        "image": null
       }
     ]
   },

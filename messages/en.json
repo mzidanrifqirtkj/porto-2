@@ -7,7 +7,12 @@
     "about": "About",
     "skills": "Skills",
     "experience": "Experience",
-    "projects": "Projects"
+    "projects": "Projects",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "ScrollToTop": {
+    "backToTop": "Back to top"
   },
   "Social": {
     "linkedin": "LinkedIn",
@@ -124,28 +129,32 @@
         "description": "A Waqf-based CMS with 20 customizable templates on Laravel MVC, letting non-technical users launch a professional website in under 30 minutes.",
         "techStack": ["Laravel", "MVC", "Bootstrap", "MySQL"],
         "demoUrl": null,
-        "githubUrl": null
+        "githubUrl": null,
+        "image": null
       },
       {
         "title": "Hospital Information System",
         "description": "Multi-institution hospital information systems with Docker-based deployment and Redis-cached data access for reliable, low-latency operation.",
         "techStack": ["PHP", "Oracle", "Docker", "Redis"],
         "demoUrl": null,
-        "githubUrl": null
+        "githubUrl": null,
+        "image": null
       },
       {
         "title": "Real-time Admin Dashboard",
         "description": "A responsive admin dashboard with real-time analytics, charts, and tables built for industrial-sector clients.",
         "techStack": ["React", "Tailwind CSS", "Laravel"],
         "demoUrl": null,
-        "githubUrl": null
+        "githubUrl": null,
+        "image": null
       },
       {
         "title": "Employee Management Mobile App",
         "description": "Mobile apps for attendance, task distribution, and overtime tracking with real-time sync, backed by a Laravel + Golang microservice API at 99.9% uptime.",
         "techStack": ["Flutter", "Golang", "Laravel", "MySQL"],
         "demoUrl": null,
-        "githubUrl": null
+        "githubUrl": null,
+        "image": null
       }
     ]
   },
